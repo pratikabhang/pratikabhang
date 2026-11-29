@@ -250,28 +250,28 @@ The Python programming language was named after Monty Python, not the snake.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** A farmer has 17 sheep. All but 9 run away. How many remain?
+**Puzzle:** What comes next: 2, 4, 8, 16, __?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** 9 sheep. “All but 9” means all except nine ran away.
+**Answer:** 32. Each number doubles.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**Which Git command creates a new branch and switches to it?**
+**What is the average time complexity of hash-table lookup, assuming good hashing?**
 
-- A. git merge
-- B. git switch -c
-- C. git status
-- D. git clone
+- A. O(1)
+- B. O(log n)
+- C. O(n)
+- D. O(n²)
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** B — `git switch -c <branch-name>`.
+**Correct answer:** A — O(1) on average.
 
 </details>
 
