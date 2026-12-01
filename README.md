@@ -246,32 +246,32 @@ I'm a computer engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-The word “robot” comes from a Czech word associated with forced labor.
+Your brain uses cellular recycling processes such as autophagy to break down and reuse damaged components.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** What has keys but cannot open locks?
+**Puzzle:** I am an odd number. Remove one letter and I become even. What number am I?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** A piano.
+**Answer:** Seven. Remove the “s” and it becomes “even”.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**What is the average time complexity of hash-table lookup, assuming good hashing?**
+**Which Git command creates a new branch and switches to it?**
 
-- A. O(1)
-- B. O(log n)
-- C. O(n)
-- D. O(n²)
+- A. git merge
+- B. git switch -c
+- C. git status
+- D. git clone
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** A — O(1) on average.
+**Correct answer:** B — `git switch -c <branch-name>`.
 
 </details>
 
