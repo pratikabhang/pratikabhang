@@ -99,8 +99,8 @@ I'm a computer engineering enthusiast passionate about software development, eme
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,php,bash&perline=8"
-    alt="C, C++, Java, Python, JavaScript, TypeScript, PHP, Bash"
+    src="https://skillicons.dev/icons?i=cpp,java,python,js,php,bash&perline=8"
+    alt="C++, Java, Python, JavaScript, PHP"
   />
 </p>
 
@@ -108,8 +108,8 @@ I'm a computer engineering enthusiast passionate about software development, eme
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=html,css,sass,react,vite,nextjs,vue,angular,tailwind,bootstrap&perline=10"
-    alt="HTML, CSS, Sass, React, Vite, Next.js, Vue, Angular, Tailwind CSS, Bootstrap"
+    src="https://skillicons.dev/icons?i=html,css,sass,react,vite,angular,tailwind,bootstrap&perline=10"
+    alt="HTML, CSS, Sass, React, Vite, Angular, Tailwind CSS, Bootstrap"
   />
 </p>
 
@@ -117,8 +117,8 @@ I'm a computer engineering enthusiast passionate about software development, eme
 
 <p align="left">
   <img
-    src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,flask,fastapi,spring,graphql,nginx&perline=9"
-    alt="Node.js, Express, NestJS, Django, Flask, FastAPI, Spring, GraphQL, Nginx"
+    src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi,spring,apache,nginx&perline=9"
+    alt="Node.js, Express, Django, Flask, FastAPI, Spring, Apache, Nginx"
   />
 </p>
 
@@ -145,7 +145,7 @@ I'm a computer engineering enthusiast passionate about software development, eme
 <p align="left">
   <img
     src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,ansible,jenkins,githubactions&perline=9"
-    alt="AWS, Azure, Google Cloud, Docker, Kubernetes, Terraform, Ansible, Jenkins, GitHub Actions"
+    alt="AWS, Azure, Google Cloud, Docker, Kubernetes, Jenkins, GitHub Actions"
   />
 </p>
 
@@ -163,7 +163,7 @@ I'm a computer engineering enthusiast passionate about software development, eme
 <p align="left">
   <img
     src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,pycharm,figma,postman,jest,vitest&perline=10"
-    alt="Git, GitHub, GitLab, VS Code, IntelliJ IDEA, PyCharm, Figma, Postman, Jest, Vitest"
+    alt="Git, GitHub, GitLab, VS Code, IntelliJ IDEA, PyCharm, Figma, Postman"
   />
 </p>
 
