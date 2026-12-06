@@ -253,7 +253,7 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-The word “robot” comes from a Czech word associated with forced labor.
+Binary search can find an item in a sorted list in logarithmic time.
 
 ### 🧩 Brain Teaser of the Day
 
