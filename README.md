@@ -268,17 +268,17 @@ Binary search can find an item in a sorted list in logarithmic time.
 
 ### ⚡ Tech Quiz of the Day
 
-**Which Git command creates a new branch and switches to it?**
+**Which data structure follows Last In, First Out (LIFO)?**
 
-- A. git merge
-- B. git switch -c
-- C. git status
-- D. git clone
+- A. Queue
+- B. Stack
+- C. Tree
+- D. Graph
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** B — `git switch -c <branch-name>`.
+**Correct answer:** B — Stack. The last item added is the first item removed.
 
 </details>
 
