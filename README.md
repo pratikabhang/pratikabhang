@@ -253,32 +253,32 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-Binary search can find an item in a sorted list in logarithmic time.
+The word “robot” comes from a Czech word associated with forced labor.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** I am an odd number. Remove one letter and I become even. What number am I?
+**Puzzle:** What comes next: 2, 4, 8, 16, __?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** Seven. Remove the “s” and it becomes “even”.
+**Answer:** 32. Each number doubles.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**Which data structure follows Last In, First Out (LIFO)?**
+**What is the average time complexity of hash-table lookup, assuming good hashing?**
 
-- A. Queue
-- B. Stack
-- C. Tree
-- D. Graph
+- A. O(1)
+- B. O(log n)
+- C. O(n)
+- D. O(n²)
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** B — Stack. The last item added is the first item removed.
+**Correct answer:** A — O(1) on average.
 
 </details>
 
