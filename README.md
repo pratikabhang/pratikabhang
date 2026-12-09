@@ -253,32 +253,32 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-The word “robot” comes from a Czech word associated with forced labor.
+Octopuses have three hearts, and two of them pump blood to the gills.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** What comes next: 2, 4, 8, 16, __?
+**Puzzle:** What has keys but cannot open locks?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** 32. Each number doubles.
+**Answer:** A piano.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**What is the average time complexity of hash-table lookup, assuming good hashing?**
+**Which data format commonly uses key-value pairs and arrays?**
 
-- A. O(1)
-- B. O(log n)
-- C. O(n)
-- D. O(n²)
+- A. JPEG
+- B. JSON
+- C. MP3
+- D. PNG
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** A — O(1) on average.
+**Correct answer:** B — JSON.
 
 </details>
 
