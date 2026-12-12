@@ -253,7 +253,7 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-The first computer bug was a literal moth found in a relay computer in 1947; the term “bug” was already in use.
+The word “robot” comes from a Czech word associated with forced labor.
 
 ### 🧩 Brain Teaser of the Day
 
