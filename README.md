@@ -253,32 +253,32 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-Your brain uses cellular recycling processes such as autophagy to break down and reuse damaged components.
+A day on Venus is longer than its year when measured by its rotation and orbit.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** I am an odd number. Remove one letter and I become even. What number am I?
+**Puzzle:** A room has 4 corners. A cat sits in each corner, and each cat sees 3 cats. How many cats are there?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** Seven. Remove the “s” and it becomes “even”.
+**Answer:** 4 cats; each can see the other three.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**Which HTTP status code commonly means “Not Found”?**
+**Which data format commonly uses key-value pairs and arrays?**
 
-- A. 200
-- B. 301
-- C. 404
-- D. 500
+- A. JPEG
+- B. JSON
+- C. MP3
+- D. PNG
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** C — 404.
+**Correct answer:** B — JSON.
 
 </details>
 
