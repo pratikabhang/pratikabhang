@@ -253,32 +253,32 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-The Python programming language was named after Monty Python, not the snake.
+Binary search can find an item in a sorted list in logarithmic time.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** I am an odd number. Remove one letter and I become even. What number am I?
+**Puzzle:** A farmer has 17 sheep. All but 9 run away. How many remain?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** Seven. Remove the “s” and it becomes “even”.
+**Answer:** 9 sheep. “All but 9” means all except nine ran away.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**Which Git command creates a new branch and switches to it?**
+**What is the average time complexity of hash-table lookup, assuming good hashing?**
 
-- A. git merge
-- B. git switch -c
-- C. git status
-- D. git clone
+- A. O(1)
+- B. O(log n)
+- C. O(n)
+- D. O(n²)
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** B — `git switch -c <branch-name>`.
+**Correct answer:** A — O(1) on average.
 
 </details>
 
