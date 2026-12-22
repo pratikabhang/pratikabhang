@@ -257,28 +257,28 @@ Octopuses have three hearts, and two of them pump blood to the gills.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** What comes next: 2, 4, 8, 16, __?
+**Puzzle:** A farmer has 17 sheep. All but 9 run away. How many remain?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** 32. Each number doubles.
+**Answer:** 9 sheep. “All but 9” means all except nine ran away.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**Which data structure follows Last In, First Out (LIFO)?**
+**What is the average time complexity of hash-table lookup, assuming good hashing?**
 
-- A. Queue
-- B. Stack
-- C. Tree
-- D. Graph
+- A. O(1)
+- B. O(log n)
+- C. O(n)
+- D. O(n²)
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** B — Stack. The last item added is the first item removed.
+**Correct answer:** A — O(1) on average.
 
 </details>
 
