@@ -253,7 +253,7 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-Octopuses have three hearts, and two of them pump blood to the gills.
+The Python programming language was named after Monty Python, not the snake.
 
 ### 🧩 Brain Teaser of the Day
 
@@ -268,17 +268,17 @@ Octopuses have three hearts, and two of them pump blood to the gills.
 
 ### ⚡ Tech Quiz of the Day
 
-**What is the average time complexity of hash-table lookup, assuming good hashing?**
+**Which data structure follows Last In, First Out (LIFO)?**
 
-- A. O(1)
-- B. O(log n)
-- C. O(n)
-- D. O(n²)
+- A. Queue
+- B. Stack
+- C. Tree
+- D. Graph
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** A — O(1) on average.
+**Correct answer:** B — Stack. The last item added is the first item removed.
 
 </details>
 
