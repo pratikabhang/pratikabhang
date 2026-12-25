@@ -253,7 +253,7 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-Binary search can find an item in a sorted list in logarithmic time.
+Your brain uses cellular recycling processes such as autophagy to break down and reuse damaged components.
 
 ### 🧩 Brain Teaser of the Day
 
@@ -268,17 +268,17 @@ Binary search can find an item in a sorted list in logarithmic time.
 
 ### ⚡ Tech Quiz of the Day
 
-**Which HTTP status code commonly means “Not Found”?**
+**What is the average time complexity of hash-table lookup, assuming good hashing?**
 
-- A. 200
-- B. 301
-- C. 404
-- D. 500
+- A. O(1)
+- B. O(log n)
+- C. O(n)
+- D. O(n²)
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** C — 404.
+**Correct answer:** A — O(1) on average.
 
 </details>
 
