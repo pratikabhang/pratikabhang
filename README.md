@@ -253,7 +253,7 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-A day on Venus is longer than its year when measured by its rotation and orbit.
+The Python programming language was named after Monty Python, not the snake.
 
 ### 🧩 Brain Teaser of the Day
 
@@ -268,17 +268,17 @@ A day on Venus is longer than its year when measured by its rotation and orbit.
 
 ### ⚡ Tech Quiz of the Day
 
-**Which data format commonly uses key-value pairs and arrays?**
+**Which HTTP status code commonly means “Not Found”?**
 
-- A. JPEG
-- B. JSON
-- C. MP3
-- D. PNG
+- A. 200
+- B. 301
+- C. 404
+- D. 500
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** B — JSON.
+**Correct answer:** C — 404.
 
 </details>
 
