@@ -253,32 +253,32 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-The Python programming language was named after Monty Python, not the snake.
+The first computer bug was a literal moth found in a relay computer in 1947; the term “bug” was already in use.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** What comes next: 2, 4, 8, 16, __?
+**Puzzle:** A farmer has 17 sheep. All but 9 run away. How many remain?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** 32. Each number doubles.
+**Answer:** 9 sheep. “All but 9” means all except nine ran away.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**Which HTTP status code commonly means “Not Found”?**
+**Which data format commonly uses key-value pairs and arrays?**
 
-- A. 200
-- B. 301
-- C. 404
-- D. 500
+- A. JPEG
+- B. JSON
+- C. MP3
+- D. PNG
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** C — 404.
+**Correct answer:** B — JSON.
 
 </details>
 
