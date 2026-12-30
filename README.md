@@ -253,32 +253,32 @@ I'm a Computer Engineering enthusiast passionate about software development, eme
 
 ### 🧠 Random Fact of the Day
 
-The first computer bug was a literal moth found in a relay computer in 1947; the term “bug” was already in use.
+Your brain uses cellular recycling processes such as autophagy to break down and reuse damaged components.
 
 ### 🧩 Brain Teaser of the Day
 
-**Puzzle:** A farmer has 17 sheep. All but 9 run away. How many remain?
+**Puzzle:** I am an odd number. Remove one letter and I become even. What number am I?
 
 <details>
 <summary>💡 Reveal the solution</summary>
 
-**Answer:** 9 sheep. “All but 9” means all except nine ran away.
+**Answer:** Seven. Remove the “s” and it becomes “even”.
 
 </details>
 
 ### ⚡ Tech Quiz of the Day
 
-**Which data format commonly uses key-value pairs and arrays?**
+**Which HTTP status code commonly means “Not Found”?**
 
-- A. JPEG
-- B. JSON
-- C. MP3
-- D. PNG
+- A. 200
+- B. 301
+- C. 404
+- D. 500
 
 <details>
 <summary>✅ Reveal the answer</summary>
 
-**Correct answer:** B — JSON.
+**Correct answer:** C — 404.
 
 </details>
 
